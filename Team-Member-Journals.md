@@ -1,0 +1,1 @@
+## This folder contains individual pages for each team member's respective journal.
