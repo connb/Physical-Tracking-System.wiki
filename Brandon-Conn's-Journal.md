@@ -1,5 +1,7 @@
 # This is Brandon's Journal
 
+## Total Hours: 3
+
 ## GitHub Certification
 "This certifies that I have completed the assigned GitHub reading / exercises."
 
