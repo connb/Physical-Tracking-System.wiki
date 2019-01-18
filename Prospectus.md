@@ -55,3 +55,11 @@ It can sometimes be frustrating to force yourself to slow down and take others o
 ### (Brandon) 8.04. Improve their understanding of the software and related documents on which they work and of the environment in which they will be used.
 
 The project we will be working on utilizes a programming language which none of the team members have programmed in before; we will be using systems and hardware which we have no experience with at all; and most of us have never experienced the environment that our project will be used in. Therefore, it is very important for us to fully understand the system we are creating and how it interacts in its environment, as well as have a solid understanding of the programming language we are using in order to produce quality code. 
+
+###(Matt) 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+
+We will be working directly with an existing company that will be providing us access to patented and proprietary information, systems, processes, and designs. It will be extremely important to not allow this information to be distributed outside of the company’s control, as this could result in competitors making use of their protected intellectual properties to gain an unfair advantage in their market.
+
+###(Matt)3.07. Strive to fully understand the specifications for software on which they work.
+
+Making sure we fully understand the needs of our sponsor will help us develop a product that fully meets their expectations. Additionally, through probing with the right questions, we should strive to make our software in such a way as to be able to integrate with planned enhancements for the the company in the future, thereby extending the useful life of the software beyond the initial scope of the project.
