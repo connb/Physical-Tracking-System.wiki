@@ -1,0 +1,1 @@
+Done the reading and some exercises. "This certifies that I have completed the assigned github reading / exercises."
