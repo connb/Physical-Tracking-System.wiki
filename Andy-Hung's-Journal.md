@@ -1,1 +1,2 @@
-# This is Andy's Journal
+##  01/18/19 
+This certifies that I have completed the assigned GitHub reading / exercises."
