@@ -6,5 +6,5 @@ Learned some C#. (2 hour)
 Learned some C#. (1 hour)
 ## 01/14/19
 Learned some C#. (1 hour)
-## 1/9/19 3-4 PM 
+## 01/14/19
 Met with team at library to discuss about the project and how we are going to start moving forward. (1 hour)
